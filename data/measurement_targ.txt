@@ -1,0 +1,5 @@
+example.com
+google.com
+www.youtube.com
+youtu.be
+rutube.ru
